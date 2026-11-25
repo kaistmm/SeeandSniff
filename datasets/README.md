@@ -30,6 +30,10 @@ Download SmellNet from [here](https://huggingface.co/datasets/DeweiFeng/SmellNet
 
     Each IIoU sample has two masks (one per ingredient). Download the mask zip files from [here](https://huggingface.co/sswwoo/SeeandSniff/tree/main/eval_masks) and extract them into `datasets/mask_iiou_first/` and `datasets/mask_iiou_second/`.
 
+### 1.4 Missing Images
+
+Some image URLs may no longer be accessible. If any images fail to download, please request them via [this form](https://docs.google.com/forms/d/e/1FAIpQLScj47ZPre3bwolXEtDPruHPdhzDSf94MFz8oHSuB15OJTJ6rg/viewform).
+
 
 ## 2. Data Structure
 Expected `datasets/` layout:

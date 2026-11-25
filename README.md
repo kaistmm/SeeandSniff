@@ -95,6 +95,8 @@ bash scripts/train.sh
 
 Checkpoints, args, and logs are written to `outputs/<experiment_name>/`.
 
+Among the trained checkpoints whose smell→image R@1 is within 0.5 %p of the run's best, we report the one with the highest image→smell R@1.
+
 
 ## 5. Citation
 
