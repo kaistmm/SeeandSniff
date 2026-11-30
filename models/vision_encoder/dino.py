@@ -66,6 +66,7 @@ class DINOv3VisionBackbone(nn.Module):
                 REPO_DIR,
                 'dinov3_vits16',
                 source='local',
+                pretrained=use_pretrained,
                 weights=weights_path
             )
             
@@ -80,6 +81,7 @@ class DINOv3VisionBackbone(nn.Module):
                 REPO_DIR,
                 'dinov3_vitb16',
                 source='local',
+                pretrained=use_pretrained,
                 weights=weights_path
             )
         

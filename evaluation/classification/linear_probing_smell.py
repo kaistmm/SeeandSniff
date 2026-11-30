@@ -184,6 +184,9 @@ def load_pretrained_model(checkpoint_path, config_path, device):
         vision_model_name=vision_model_name,
         vision_clip_pretrained=train_args.get('vision_clip_pretrained', 'datacomp_xl_s13b_b90k'),
         vision_dino_repo_local=vision_dino_repo_local,
+        # The checkpoint holds the full vision backbone, so skip the separate
+        # DINOv3 pretrained weights; load_state_dict below overwrites them anyway.
+        vision_use_pretrained=False,
         vision_forward_option=train_args['vision_forward_option'],
         vision_projection_type=train_args['vision_projection_type'],
         
