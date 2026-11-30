@@ -214,6 +214,9 @@ else:
 config = ModelConfig(
     vision_backbone=vision_backbone,
     vision_model_name=vision_model_name,
+    # The checkpoint holds the full vision backbone, so skip the separate
+    # DINOv3 pretrained weights; load_state_dict below overwrites them anyway.
+    vision_use_pretrained=False,
     vision_forward_option=args.vision_forward_option,
     vision_projection_type=args.vision_projection_type,
     vision_freeze_backbone=args.vision_freeze_backbone,
